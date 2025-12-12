@@ -1,0 +1,16 @@
+
+:root {
+  --bg-1: linear-gradient(135deg,#f8fafc,#eef2ff);
+  --muted: #6b7280;
+  --card-radius: 12px;
+}
+
+body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; -webkit-font-smoothing:antialiased; }
+.bg-gradient { background: var(--bg-1); min-height:100vh; }
+.card.shadow-soft { border-radius: var(--card-radius); box-shadow: 0 8px 24px rgba(16,24,40,0.06); }
+.logo-circle { width:48px; height:48px; border-radius:10px; background: linear-gradient(135deg,#6c5ce7,#00b894); color:white; display:flex; align-items:center; justify-content:center; font-size:18px; }
+.form-label { font-weight:600; color:#111827; }
+small.text-muted { color:var(--muted) !important; }
+button.btn-primary { background: linear-gradient(90deg,#6c5ce7,#00b894); border: none; }
+.progress { background: #f3f4f6; }
+.table td, .table th { vertical-align: middle; }
